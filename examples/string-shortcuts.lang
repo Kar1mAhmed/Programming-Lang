@@ -1,0 +1,15 @@
+// String shortcuts added on top of the book's language.
+
+// + mixes strings and numbers (whole numbers print without ".0")
+var name = "Ada";
+print "Hello, " + name + "!";   // Hello, Ada!
+print "Level " + 2;             // Level 2
+print 3 + " apples";            // 3 apples
+
+// * repeats a string
+print "ha" * 3;                 // hahaha
+print 2 * "-=";                 // -=-=
+
+// - trims characters
+print "Hello World" - 6;        // Hello      (drops the last 6)
+print 6 - "Hello World";        // World      (drops the first 6)

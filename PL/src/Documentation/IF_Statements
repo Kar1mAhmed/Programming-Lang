@@ -21,7 +21,7 @@ else
 //********************************************************
 
 //Grade Calculation
-var grade = //Enter the grade;
+var grade = 78; // change this value to try other branches
 
 if (grade >= 85)
 {

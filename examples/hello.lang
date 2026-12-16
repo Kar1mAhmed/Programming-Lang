@@ -1,0 +1,2 @@
+// The smallest program: print a value.
+print "Hello, world!";

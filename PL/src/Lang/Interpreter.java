@@ -61,7 +61,7 @@ class Interpreter implements Expr.Visitor<Object>,
                 }
             case MINUS:
                 if(left instanceof Double && right instanceof Double){
-                    return (Object) ((Double) left / (Double) right);
+                    return (Object) ((Double) left - (Double) right);
                 }
 
                 if(left instanceof Double && right instanceof String){
