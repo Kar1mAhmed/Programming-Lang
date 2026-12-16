@@ -31,6 +31,8 @@ Built by following Part II of Robert Nystrom's [*Crafting Interpreters*](https:/
 var price = 20;
 var qty = 3;
 print price * qty;              // 60
+print price * qty - 15;         // 45
+print price * qty - 15;         // 45
 
 // My string shortcuts
 var name = "Ada";
@@ -141,9 +143,8 @@ Lang.shot.runFile("examples/string-shortcuts.lang")
 
 The interpreter covers the book's chapters 4 to 9 (Scanning through Control Flow). The keywords `fun`, `return`, `class`, `this` and `super` are already reserved by the scanner; functions and classes are the next step.
 
-**Known issues**
+**Known issue**
 
-- Subtracting two numbers currently divides them (`10 - 4` prints `2.5`), a side effect of the string-trimming extension.
 - Negating something that isn't a number (`-"text"`) crashes with a Java exception instead of a language error.
 
 ## 📚 Credits

@@ -202,7 +202,6 @@ primary        → NUMBER | STRING | "true" | "false" | "nil"
 ## Not implemented yet
 
 - **Functions and classes.** `fun`, `return`, `class`, `this` and `super` are reserved words, but the parser doesn't accept them yet.
-- **Number subtraction** currently divides (`10 - 4` prints `2.5`).
 - **Negating a non-number** (`-"text"`) crashes with a Java exception instead of a language error.
 
 ## For contributors
