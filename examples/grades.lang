@@ -1,0 +1,14 @@
+// if / else if / else chain.
+var grade = 78;
+
+if (grade >= 85) {
+  print "Excellent";
+} else if (grade >= 75) {
+  print "Very good";
+} else if (grade >= 60) {
+  print "Good";
+} else if (grade >= 50) {
+  print "Pass";
+} else {
+  print "Failed";
+}

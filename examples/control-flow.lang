@@ -1,0 +1,27 @@
+// Blocks, scopes and loops.
+
+var scope = "global";
+{
+  var scope = "inner";
+  print scope;                  // inner
+}
+print scope;                    // global
+
+// for loop (desugared into a while loop by the parser)
+for (var i = 1; i <= 5; i = i + 1) {
+  if (i == 3) print "three";
+  else print i;
+}
+
+// while loop
+var stars = "";
+var n = 0;
+while (n < 4) {
+  stars = stars + "*";
+  n = n + 1;
+}
+print stars;                    // ****
+
+// logical operators return one of their operands
+print nil or "fallback";        // fallback
+print true and "both true";     // both true
